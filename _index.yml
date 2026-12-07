@@ -22,6 +22,10 @@ product-family:
     url: "../data-services-backup-recovery/index.html"
     summary: 保护和恢复您的 ONTAP 资源。
     tags: all, data services
+  - title: NetApp Disaster Recovery
+    url: "../data-services-disaster-recovery/index.html"
+    summary: 为您的 VMware 工作负载执行完整的灾难保护解决方案。
+    tags: all, data services
   - title: NetApp Console 本地部署 API 文档
     url: "../console-local-automation/index.html"
     summary: 使用 NetApp Console 本地部署 API，以编程方式管理 NetApp Console 本地部署和存储资源。

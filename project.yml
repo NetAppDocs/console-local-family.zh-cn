@@ -1,7 +1,7 @@
 ---
 settings:
   name: NetApp Console local deployment
-  search: console-local,  data-services-backup-recovery,  console-local-relnotes,
+  search: console-local,  data-services-backup-recovery,  data-services-disaster-recovery,  console-local-relnotes,
     console-local-automation
   internal:
     pdf_enabled: false
